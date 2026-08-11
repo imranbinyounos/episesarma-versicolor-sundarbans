@@ -1,0 +1,9 @@
+
+# raw/derived specimen data - never commit
+data/*.csv
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
