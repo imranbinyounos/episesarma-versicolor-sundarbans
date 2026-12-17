@@ -8,6 +8,12 @@ size structure, the carapace width-body weight relationship, condition
 indices, and length-frequency-based estimation of growth, mortality, and
 selectivity (ELEFAN, TropFishR).
 
+## Published Paper
+
+Younos, I.B., et al. (2026). Population Structure and Sexual Dimorphism of Violet Vinegar Crab (*Episesarma versicolor*) in Bangladesh's Sundarbans: A Quantitative Baseline Study. *Estuarine, Coastal and Shelf Science*, 110477. https://doi.org/10.1016/j.ecss.2026.110477
+
+If you use this code, please cite the paper above.
+
 <p align="center">
   <img src="results/figures/Figure_1.png" width="100%" alt="Sundarbans sampling-site map">
 </p>
